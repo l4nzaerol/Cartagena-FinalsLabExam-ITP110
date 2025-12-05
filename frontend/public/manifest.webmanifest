@@ -1,0 +1,17 @@
+{
+  "name": "Clarisse Sports",
+  "short_name": "Clarisse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4f0",
+  "theme_color": "#d4a574",
+  "description": "Clarisse Sports — elegant volleyball training tracker with realtime sync and offline support.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
+
